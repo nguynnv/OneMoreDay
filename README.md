@@ -21,12 +21,3 @@ You must discover the answers for yourself:
 
 Take your time. Rest if you need to. And if today feels like an overwhelming struggle, remember: sometimes, the most important thing you can do is simply give yourself **one more day**. 
 
-## Installation
-- Ensure you have [PowerShell 7](https://apps.microsoft.com/detail/9MZ1SNWT0N5D?hl=en-us&gl=VN&ocid=pdpshare) installed.
-- Download this repository by click [here](https://github.com/nguynnv/OneMoreDay/archive/refs/heads/main.zip) and extract its contents.
-- Run the `start.bat` file to begin playing.
-
-## System Requirements
-- The game currently only runs on Windows (Windows 11 is recommended).
-- Any CPU is supported.
-- No GPU is required.
